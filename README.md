@@ -1,0 +1,1 @@
+# fryminds.github.io
